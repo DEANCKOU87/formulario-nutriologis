@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.risk-red {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.risk-yellow {
+  background-color: #fff8e1;
+  color: #f57c00;
+}
+
+.risk-green {
+  background-color: #e8f5e9;
+  color: #388e3c;
+}
+
+.dark .risk-red {
+  background-color: #4a2a2a;
+}
+
+.dark .risk-yellow {
+  background-color: #4a452a;
+}
+
+.dark .risk-green {
+  background-color: #2a3a2a;
+}
